@@ -1,0 +1,96 @@
+body{
+font-family: "Oswald", sans-serif;
+}
+
+.topBar{
+     background: linear-gradient(to right,#1b59b5, rgb(84, 131, 84));
+    padding: 0px;
+}
+.top-bar-icon{
+    margin-left: 300px;
+    
+}
+.top-bar-icon span{
+    padding: 7px;
+}
+.navbar{
+   background: linear-gradient(to right,#1f4174, rgb(49, 98, 49));
+ 
+   
+   
+}
+
+#navbarNav{
+    margin-right: 35px;
+}
+.navbar-brand img {
+    margin-top: 20px;
+    margin-left: 15px;
+    height: 70px;
+    width: 70px;
+}
+
+.nav-item a{
+    
+    color: white;
+    font-weight: 400;
+}
+.heading{
+    font-weight: 800;
+    margin-top: 30px;
+    font-size: 23px;
+    margin-bottom: -2px;
+}
+.navbar-nav {
+  gap: 20px;
+}
+
+.nav-link {
+  font-weight: 500;
+}
+
+.footer{
+    padding: 0;
+    margin-top: 100px;
+    background: linear-gradient(to right,#1f4174, rgb(49, 98, 49));
+    color: white;
+}
+.banner{
+    padding: 0px;
+    margin-top: 12px;
+    position: relative;
+   width: 100%;
+   height: 300px;
+   
+}
+.banner img{
+   
+    height: 250px;
+    width: 100%;
+    
+}
+.first-head{
+    background: linear-gradient(to right , rgba(0, 0, 0, 0.573), rgba(0, 0, 0, 0.619));
+    text-align: center;
+    top: 0;
+    position: absolute;
+    width: 100%;
+    height: 250px;
+    color: whitesmoke
+    
+}
+.first-head h1{
+    margin-top: 60px;
+    font-size: 45px;
+    font-weight: 900;
+}
+.main-content{
+    background-color: rgb(157, 217, 157);
+    border: 1px solid transparent;
+    border-radius: 10px;
+    height: 700px;
+    margin-top: -10px;
+    width: 90%;
+    margin: 0px auto;
+    
+}

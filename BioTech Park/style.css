@@ -1,0 +1,127 @@
+body{
+font-family: "Oswald", sans-serif;
+}
+
+.topBar{
+     background: linear-gradient(to right,#1b59b5, rgb(84, 131, 84));
+    padding: 0px;
+}
+.top-bar-icon{
+    margin-left: 300px;
+    
+}
+.top-bar-icon span{
+    padding: 7px;
+}
+.navbar{
+   background: linear-gradient(to right,#1f4174, rgb(49, 98, 49));
+ 
+   
+   
+}
+
+#navbarNav{
+    margin-right: 35px;
+}
+.navbar-brand img {
+    margin-top: 20px;
+    margin-left: 15px;
+    height: 70px;
+    width: 70px;
+}
+
+.nav-item a{
+    
+    color: white;
+    font-weight: 400;
+}
+.heading{
+    font-weight: 800;
+    margin-top: 30px;
+    font-size: 23px;
+    margin-bottom: -2px;
+}
+.navbar-nav {
+  gap: 20px;
+}
+
+.nav-link {
+  font-weight: 500;
+}
+#content {
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  transform: translateY(-50%);
+  color:white;
+  background: rgba(33, 99, 24, 0.7); 
+  padding: 30px;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  height: 250px;
+  width: 700px;
+  z-index: 10;
+}
+.card{
+    margin-top: 20px;
+    width: 20rem;
+}
+.card-container{
+    margin-top: 50px;
+    margin-left: 35px;
+    margin-bottom: 15px;
+    
+}
+#card-heading{
+    
+    margin-bottom: 25px;
+    margin-top: 20px;
+    font-weight: 500;
+}
+#card-heading h3{
+    font-size: 35px;
+}
+#cards-one{
+    align-items: center;
+    background-color: rgba(220, 214, 214, 0.351);
+    border-radius: 10px;
+    height: 350px;
+    width: 95%;
+    box-shadow: rgb(14, 13, 13);
+}
+#cards-two{
+    align-items: center;
+    background-color: rgba(220, 214, 214, 0.351);
+    border-radius: 10px;
+    height: 400px;
+    width: 95%;
+    box-shadow: rgb(14, 13, 13);
+}
+.card-title a{
+    margin-left: 80px;
+    
+}
+.About{
+   background: linear-gradient(to right,#1f4174, rgb(49, 98, 49));
+   height: 450px;
+   align-items: center;
+}
+
+.descp{
+    margin-left: 20px;
+    color: white;
+    text-align: justify;
+    
+}
+.descp h3{
+    font-size: 30px;
+}
+.About iframe{
+     margin-left: 70px;
+}
+
+.footer{
+    margin-top: 100px;
+    background: linear-gradient(to right,#1f4174, rgb(49, 98, 49));
+    color: white;
+}

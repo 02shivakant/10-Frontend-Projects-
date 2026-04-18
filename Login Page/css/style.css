@@ -1,0 +1,75 @@
+body{
+    background-image: linear-gradient(to right ,rgba(0, 0, 255, 0.401), rgba(255, 0, 0, 0.412)) , url('../images/background2.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 98vh;
+    overflow: hidden;
+}
+#main-container{
+    height: 620px;
+    width: 380px;
+    background-color: white;
+    border: 1px solid transparent;
+    margin: 0px auto;
+    margin-top: 55px;
+    border-radius: 1px;
+    
+}
+.logo{
+    height: 130px;
+    width: 100%;
+    margin-top: 70px;
+    text-align: center;
+}
+.logo img{
+    height: 105px;
+    width: 105px;
+}
+.title{
+    height: 70px;
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    font-family: SourceSansPro-Bold;
+    color: #77120c;
+}
+.main-body{
+    height: 300px;
+    width:100%;
+    margin: 0px auto;
+    
+    text-align: center;
+
+}
+.main-body input{
+    height: 35px;
+    width: 80%;
+    margin: 15px;
+    padding: 15px;
+    font-family: SourceSansPro-Bold;
+    font-size: 18px;
+    
+
+}
+.main-body button{
+    height: 50px;
+    width: 60%;
+    color: white;
+    border: none;
+    background-color: #77120c;
+    font-family: SourceSansPro-Bold ;
+    font-weight: 400;
+    font-size: 18px;
+}
+.main-body a{
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+}
+p{
+    font-size: 12px;
+    text-align: center;
+    font-family: SourceSansPro-Bold ;
+    margin-top: -13px;
+}
+

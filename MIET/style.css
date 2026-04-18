@@ -1,0 +1,175 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Oswald", sans-serif;
+}
+.top-bar{
+    background-color: #911E75;
+    height: 40px;
+    color: white;
+
+}
+.top-bar p{
+    font-weight: 450;
+    text-align: center;
+    margin-top: 8px;
+}
+.top-bar .icons{
+    text-align: center;
+    margin-top: 8px;
+    display: flex;
+    gap: 40px;
+}
+.top-bar .icons i{
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+
+}
+.nav-links{
+    margin-left: 50px;
+    display: flex;
+    gap: 30px;
+}
+.serch{
+    border: 0.5px solid rgba(0, 0, 0, 0.402);
+    border-radius: 50%;
+}
+.d-flex{
+    width: 150px;
+    gap: 10px;
+}
+.serch{
+    width: 30px;
+    height: 30px;
+    text-align: center;
+}
+.hero-sec{
+    height: 750px;
+    background: linear-gradient(to right , #911e74a1 , #00000063), url("https://www.mangalmay.org/image/mimt/hero-section/HomePageBgMainSection-Picsart-AiImageEnhancer.webp");
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: cover;
+    border-bottom: 2px solid #911E75 ;
+}
+.content-hero{
+    color: white;
+    text-align: justify;
+    margin-top: 200px;
+    margin-left: 80px;
+}
+.content-hero h4{
+    font-size: 70px;
+    font-family: "Inter", sans-serif;
+
+}
+.content-hero p{
+    font-size: 16px
+
+}
+.content-hero i{
+    color: rgba(255, 255, 0, 0.74);
+    padding: 10px;
+    background-color: #911e746d;
+    width: 125px;
+    text-align: center;
+}
+.mid-sec{
+    background-color:antiquewhite;
+    height: 900px;
+    padding-bottom: 50px;
+}
+.top{
+    font-family: "Playfair Display", serif;
+    text-align: center;
+    margin-top: 80px;
+}
+.top p{
+    font-size: 17px;
+    background-color:antiquewhite;
+}
+.top hr{
+    width: 280px;
+    margin-left: 630px;
+    margin-top: -25px;
+}
+.top h3{
+    font-size: 35px;
+}
+.bg-black{
+    background-color: black;
+}
+.about-mid{
+    margin-top: 55px;
+    margin-left: 35px;
+    
+}
+.about-mid iframe{
+    border-radius: 17px;
+}
+.left-sec{
+    text-align: justify;
+    margin-left: 90px;
+    
+}
+.left-sec p{
+    text-align: justify;
+}
+.card-body{
+    font-size: 20px;
+    text-align: center;
+}
+.left-icon{
+    background-color: #911E75;
+    color: yellow;
+    
+}
+.third-sec{
+    background: linear-gradient(to right , #911e74da , rgba(255, 255, 0, 0.425));
+    height: 1200px;
+    text-align: center;
+    border: 2px solid rgb(234, 0, 255);
+    color: white;
+    
+}
+.third-about{
+    font-family: "Playfair Display", serif;
+    margin-top: 100px;
+}
+.third-about p{
+    font-weight: 400;
+    font-size: 18px;
+}
+.third-about h4{
+    font-weight: 700;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+.t-first-card {
+    margin-left: 90px;
+    
+    
+}
+.t-cards{
+    width: 200px !important;
+    height: 170px !important;
+    border: 1px solid #911E75;
+    background: #911e743a !important;
+    backdrop-filter: blur(10px) !important;
+    
+}
+.t-second-cards{
+    margin-top: 50px;
+    margin: 90px;
+}
+.s-cards{
+    height: 400px !important;
+}
+.s-cards img{
+    height: 250px;
+}

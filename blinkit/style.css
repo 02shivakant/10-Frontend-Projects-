@@ -1,0 +1,170 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: "Roboto", sans-serif;
+}
+.main-container{
+    width: 1200px;
+    margin: 0px auto;
+}
+.top-bar{
+    background-color: rgb(193, 234, 193);
+    height: 20px;
+    font-size: 15px;
+    font-weight: 100;
+    color: rgb(54, 80, 54);
+    
+    
+}
+.col-sm-12{
+    display: flex;
+    justify-content: space-around;
+}
+.navbar-brand{
+    font-size: 35px;
+    font-weight: 900;
+}
+.nav-line{
+    background: rgba(224, 222, 222, 0.282);
+    margin-left: 25px;
+    margin-top: 15px;
+    text-align: center;
+    border-radius: 10px;
+    width: 280px;
+
+
+}
+#head-add{
+    font-size: 18px;
+    font-weight: 900;
+    margin-bottom: 0px;
+
+}
+.nav-line p{
+    margin-top: 0px;
+    font-size: 13px;
+    
+}
+.d-flex{
+    margin-left: 20px;
+    width: 600px;
+}
+.search-container{
+    margin-top: 5px;
+}
+.nav-item{
+    width: 90px;
+    
+}
+
+.carousel-item {
+    height: 500px; 
+}
+
+
+.carousel-item img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;   
+}
+
+
+.carousel-item {
+    transition: transform 0.8s ease, opacity 0.8s ease;
+}
+
+.carousel-caption h1{
+    margin-top: 250px;
+    font-weight: 900;
+    margin-left: 150px;
+}
+.carousel-caption p{
+    margin-top: 0px;
+    font-weight: 300;
+    margin-left: 150px;
+}
+.carousel-caption {
+    
+    text-align: center;
+    margin-right: 300px;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(116, 111, 111, 0.352);
+    bottom: 20px;
+}
+.carousel-inner{
+    margin-top: 50px;
+    border-radius: 20px;
+    z-index: -900;
+}
+.img-container{
+    width: 1000px;
+    
+}
+.section-one{
+    margin-top: 30px;
+}
+.card-title{
+    margin-top: 25px !important;
+}
+.card{
+    text-align: justify;
+    font-size: 20px;
+    margin: auto;
+   
+    height: 200px; 
+}
+.sec-two{
+    margin-top: 30px;
+}
+.sec-two-heading{
+    text-align: left;
+    margin-right: 850px;
+    margin-top: 60px;
+}
+.sec-two-heading p{
+    margin-top: -10px;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+#sec-two-cards{
+    height: 500px;
+    border-radius: 30px;
+    
+    
+}
+.img-sec-two img{
+    border: 1px solid transparent;
+    border-radius: 20px 20px 0px 0px;
+    height: 300px;
+}
+.footer-container{
+    background-color: #170875e5;
+    margin-top: 90px;
+    color: white;
+}
+.image-head{
+    font-weight: 900;
+}
+.category{
+     margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+.category p{
+    font-weight: 400;
+    color: rgb(78, 187, 78);
+    font-size: 20px;
+}
+.image-card{
+    
+    height: 150px;
+    border-radius: 20px;
+}
+.image-card img{
+    height: 200px ;
+}
+.nav-container{
+    position: sticky;
+}

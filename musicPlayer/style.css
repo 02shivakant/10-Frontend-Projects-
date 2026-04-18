@@ -1,0 +1,81 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    overflow: hidden;
+}
+video{
+    height: 100%;
+    width: 100%;
+}
+.box{
+    position: absolute;
+    top: 0; 
+     height: 100%;
+    width: 100%;
+    background: linear-gradient(to right , rgba(0, 0, 0, 0.804),rgba(156, 17, 147, 0.311));
+}
+.main-sec{
+    position: absolute;
+    top: 0;
+    margin-left: 36%;
+    margin-top: 5%;
+    backdrop-filter: blur(10px);
+    box-shadow: 5px 5px 20px white;
+    border-radius: 35px;
+    height: 590px;
+    width: 430px;
+}
+.image-singer{
+    margin: 0px auto;
+    margin-top: 40px;
+    height: 240px;
+    width: 230px;
+    
+}
+.song-info{
+    text-align: center;
+    margin-top: 20px;
+    color: darkgrey;
+
+}
+.song-info p{
+    font-size: 22px;
+}
+.song-info h4{
+    margin-top: -10px;
+    font-size: 40px;
+    font-weight: 900;
+}
+.input-con{
+    margin-top: 30px;
+}
+.input-con input{
+    margin-left: 40px;
+    margin-top: 10px;
+    width: 80%;
+}
+.control-btn{
+    text-align: center;
+    margin-top: 25px;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+.bttn{
+    font-size:40px ;
+    background-color: pink;
+    height: 65px;
+    width: 65px;
+    border: 0.5px solid blue;
+    border-radius: 100%;
+    box-shadow: 10px 10px 30px rgb(36, 21, 150);
+}
+.image-singer img{
+    height: 240px;
+    width: 230px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 20px grey;
+}

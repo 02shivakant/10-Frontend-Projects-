@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+    <div class="conatiner-out">
+        <video src="vdo/backvdo.mp4"  controls autoplay muted id="video"></video>
+        <div class="box"></div>
+        <div class="main-sec">
+            <div class="hero">
+                <div class="image-singer">
+                    <img src="img/arijit.jpg" alt="imgage" id="singimg">
+                </div>
+                <div class="song-info">
+                    <p id="songname">"Gehra hua"</p>
+                    <h4 id="singname">Arijit Singh</h4>
+                </div>
+                <audio src="" id="player"></audio>
+                <div class="input-con">
+                    <input type="range" name="" id="progress" value="0">
+                </div>
+                <div class="control-btn">
+                    <div class="bttn" onclick="prev()"><i class="fa-solid fa-angles-left"></i></div>
+                    <div class="bttn" onclick="playPause()"><i class="fa-solid fa-play" id="playIcon"></i></div>
+                    <div class="bttn" onclick="next()"><i class="fa-solid fa-angles-right"></i></div>
+                </div>
+           </div>
+    </div>
+    <script src="style.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

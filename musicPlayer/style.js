@@ -1,8 +1,8 @@
-var songs= ['songs/song1.mpeg','songs/song2.mpeg','songs/song3.mpeg'];
-var singerImage = ['img/arijit.jpg','img/honey.jpg','img/edsheren.jpg'];
-var videos=['vdo/backvdo.mp4','vdo/backvdo.mp4','vdo/backvdo.mp4'];
-var songsname = ['blue eyes','gehra hua', 'cham cham'];
-var singername =['honey singh','arijit singh', 'ed sheeren'];
+var songs= ['songs/song1.mpeg','songs/song2.mpeg','songs/song3.mpeg','songs/song4.mp3','songs/song5.mp3'];
+var singerImage = ['img/tu chahiye.jpg','img/vo din.jpg','img/pehli dafa.jpg','img/honey.jpg','img/Gori_Tere_Pyaar_Mein.jpg',]
+var videos=['vdo/backvdo.mp4','vdo/backvdo.mp4','vdo/backvdo.mp4','vdo/backvdo.mp4','vdo/backvdo.mp4'];
+var songsname = ['Tu chahiye','vo din', 'Pehli Dafa','Blue Eyes','Gori_Tere_Pyar_Mein'];
+var singername =['Atif Aslam','arijit singh', 'Atif Aslam','Honey Singh','Mika Singh'];
 
 
 var player=document.getElementById('player');
